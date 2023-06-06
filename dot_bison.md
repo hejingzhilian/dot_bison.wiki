@@ -4,3 +4,8 @@ Welcome to the dot_bison wiki!
 ```
 bazel test --test_output=all //graph:graph_test
 ```
+## syntax 单测
+
+```
+bazel test --test_output=all //syntax:syntax_test
+```
